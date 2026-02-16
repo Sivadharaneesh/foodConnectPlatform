@@ -1,0 +1,24 @@
+﻿# --- 1. Dependencies (Aggressive Ignore) ---
+node_modules
+node_modules/
+**/node_modules
+**/node_modules/
+
+# --- 2. Security ---
+.env
+.env.local
+.env.*
+
+# --- 3. Build & Logs ---
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+
+# --- 4. Cleanup (Python & DB junk) ---
+venv/
+*.py
+*.db
+*.sqlite
+food_platform.db
